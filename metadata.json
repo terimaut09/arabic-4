@@ -1,0 +1,6 @@
+{
+  "name": "Coffee Lounge",
+  "description": "A premium, cinematic, and product-focused single-page coffee shop and coffee lounge website, featuring realistic floating 3D design aesthetics, auto-sliding carousel, and smooth scroll interactions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
